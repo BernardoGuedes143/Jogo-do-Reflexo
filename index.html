@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo do Reflexo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Boas-vindas ao Jogo do Reflexo!</h1>
+        <p>Clique quantas vezes puder para acumular pontos!</p>
+    </header>
+    <main>
+        <section class="s2">
+            <button id="botao">Começar/Parar</button>
+            <select name="dificuldade" id="dificuldade"> 
+                <option value="selecione">Selecione a dificuldade:</option>
+                <option value=2000>Fácil</option>
+                <option value=1000>Médio</option>
+                <option value=800>Dificil</option>
+                <option value=500>Muito difícil</option>
+            </select>
+        </section>
+        <section class="s1">
+            <div class="bola hidden"></div><br>
+        </section>
+        <section>
+            <p id="tempo"></p>
+        </section>
+        <section>
+            <p id="recorde"></p>
+            <p id="pontos"></p>
+            <p id="ultima"></p>
+        </section>
+    </main>
+    <footer>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
