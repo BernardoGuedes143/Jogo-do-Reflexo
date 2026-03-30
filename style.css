@@ -7,14 +7,14 @@
 }
 
 :root{
-    --cor-principal:#7DAACB;
-    --cor-secundaria:#E8DBB3;
+    --cor-principal:#021A54;
+    --cor-secundaria:#FF85BB;
     --cor-terciaria: #FFFDEB;
-    --cor4: #CE2626;
+    --cor4: #FFCEE3;
 }
 
 body{
-    background-color: var(--cor-principal);
+    background-image:url(imgs/fundo-roxo.jpg);
     color: var(--cor-secundaria);
     font-family: "Roboto", sans-serif;
     font-weight: 900;
@@ -59,14 +59,25 @@ main{
     position: absolute;
     width: 100px;
     height: 100px;
-    background-color:var(--cor4);
+    background-color:var(--cor-principal);
     border-radius: 50%;
     border: solid var(--cor-secundaria) 2px;
+    transition: top 0.3s linear, left 0.3s linear;
 }
 
 button{
     padding: 0.5rem;
     font-family: "Roboto", sans-serif;
+}
+
+button:hover{
+    background-color: var(--cor-principal);
+    color: var(--cor-secundaria);
+}
+
+select:hover{
+    background-color: var(--cor-principal);
+    color: var(--cor-secundaria);
 }
 
 select{
